@@ -1,1 +1,1 @@
-# Smart-Expense-Tracker
+This project is a Smart Expense Tracker built using Python that helps users record and analyze their daily expenses. The application allows users to add expenses with details such as date, category, and amount, and stores the data in a CSV file. It provides features to view all expenses, calculate total spending, and analyze category-wise expenses using Pandas. This project demonstrates file handling, data analysis, and basic command-line interface development in Python, making it a practical and beginner-friendly application.
